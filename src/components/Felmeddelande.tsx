@@ -14,7 +14,7 @@ export default function Felmeddelande({ meddelande, onForsokIgen }: Felmeddeland
   void onForsokIgen;
   return (
     <div role="alert">
-      <p>Något gick fel</p>
+      <p>{meddelande}</p>
       <Button onClick={onForsokIgen}>Försök igen</Button>
     </div>
   )
